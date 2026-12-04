@@ -19,6 +19,10 @@
 // Package metadata define the structure of the metadata supported by gRPC library.
 // Please refer to https://github.com/grpc/grpc/blob/master/doc/PROTOCOL-HTTP2.md
 // for more information about custom-metadata.
+//
+// The metadata/metasign subpackage provides cryptographic signing,
+// protected/appendable segment splitting and proxy source marking for
+// metadata that crosses intermediaries.
 package metadata // import "google.golang.org/grpc/metadata"
 
 import (
